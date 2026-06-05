@@ -38,4 +38,4 @@ http://localhost:3000
 5. Open your Vercel live URL.
 
 ## Real WhatsApp/SMS
-Currently message sending is simulated. Replace the `sendMessage()` function in `server.js` with WhatsApp Cloud API or Twilio API code.
+I built a WhatsApp Appointment Reminder System using Node.js, Express.js, Supabase, Twilio WhatsApp API, HTML, CSS, and JavaScript. The application allows users to create appointments by entering customer details and appointment time through a web form. The data is stored in Supabase and displayed in a live dashboard. When a new appointment is created, a WhatsApp confirmation message is automatically sent through Twilio. The dashboard retrieves appointment data directly from the database in real time. I also implemented the bonus reminder functionality structure for sending reminders before appointments. The application is deployed on Vercel and connected to Supabase and Twilio services
