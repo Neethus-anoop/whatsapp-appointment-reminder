@@ -33,7 +33,7 @@ http://localhost:3000
 3. Add Environment Variables:
    - SUPABASE_URL
    - SUPABASE_SERVICE_ROLE_KEY
-   - REAL_MESSAGE_ENABLED=false
+   -
 4. Deploy.
 5. Open your Vercel live URL.
 
